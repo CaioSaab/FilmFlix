@@ -1,0 +1,29 @@
+name: filmflix
+description: Catalogo de filmes em Flutter - Trabalho de Sistemas Moveis P2
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Acesso a API REST (TMDB)
+  http: ^1.2.0
+
+  # Banco de dados local
+  sqflite: ^2.3.0
+  path: ^1.8.3
+
+  # Bibliotecas do pub.dev (fora de DB/API):
+  google_fonts: ^6.2.1        # fontes personalizadas
+  carousel_slider: ^5.0.0     # carrossel de destaques
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
