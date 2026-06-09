@@ -16,7 +16,7 @@ class FilmFlixApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'FilmFlix',                        // Nome do app (usado pelo SO)
+      title: 'FilmFlix',                       
       debugShowCheckedModeBanner: false,         // Remove o banner "DEBUG" do canto
       theme: ThemeData(
         useMaterial3: true,                      // Ativa o Material Design 3

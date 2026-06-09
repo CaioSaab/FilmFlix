@@ -47,7 +47,7 @@ class AppDrawer extends StatelessWidget {
             Navigator.pop(context); // Fecha o drawer antes de abrir o dialog
             showDialog(
               context: context,
-              builder: (_) => AlertDialog(
+              builder: (dialogContext) => AlertDialog(
                 backgroundColor: const Color(0xFF1F1B2E), // Fundo escuro do dialog
                 title: Text('Sobre',
                     style: GoogleFonts.poppins(color: Colors.white)),
@@ -58,7 +58,7 @@ class AppDrawer extends StatelessWidget {
                 ),
                 actions: [
                   TextButton(
-                    onPressed: () => Navigator.pop(context), // Fecha o dialog
+                    onPressed: () => Navigator.pop(dialogContext), // Fecha o dialog
                     child: const Text('Fechar'),
                   ),
                 ],
@@ -70,18 +70,18 @@ class AppDrawer extends StatelessWidget {
             Navigator.pop(context); // Fecha o drawer antes de abrir o dialog
             showDialog(
               context: context,
-              builder: (_) => AlertDialog(
+              builder: (dialogContext) => AlertDialog(
                 backgroundColor: const Color(0xFF1F1B2E), // Fundo escuro do dialog
                 title: Text('Equipe',
                     style: GoogleFonts.poppins(color: Colors.white)),
-                // Lista de integrantes separados por quebra de linha
+                // Lista de integrantes separados
                 content: Text(
                   'Felipe Braz\nCaio Saab\nEduardo Roberto\nRichard Reiel',
                   style: GoogleFonts.poppins(color: Colors.white70),
                 ),
                 actions: [
                   TextButton(
-                    onPressed: () => Navigator.pop(context), // Fecha o dialog
+                    onPressed: () => Navigator.pop(dialogContext), // Fecha o dialog
                     child: const Text('Fechar'),
                   ),
                 ],

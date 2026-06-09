@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import '../models/movie.dart';
-import '../db/database_helper.dart';
+import '../db/database.dart';
 
-// TELA 4 — Apresentada por RICHARD REIEL
+// TELA 4 — RICHARD REIEL
 // Tela de detalhes: RECEBE um filme como PARÂMETRO (passagem de parâmetros).
 // Usa ANIMAÇÃO (Hero na imagem + AnimatedContainer no botão de favorito)
 // e grava/remove o filme no BANCO DE DADOS LOCAL.

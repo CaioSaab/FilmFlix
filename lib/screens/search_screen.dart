@@ -5,9 +5,7 @@ import '../services/movie_service.dart';
 import '../widgets/movie_card.dart';
 import 'detail_screen.dart';
 
-// TELA 2 — Apresentada por CAIO SAAB
-// Tela de busca: o usuário digita um termo e o app consulta a API REST.
-// Tela COM ESTADO (Stateful) — a lista muda conforme a busca.
+// TELA 2 — CAIO SAAB
 class SearchScreen extends StatefulWidget {
   const SearchScreen({super.key});
 
@@ -29,17 +27,17 @@ class _SearchScreenState extends State<SearchScreen> {
     if (query.isEmpty) return;             // Não busca se o campo estiver vazio
 
     setState(() {
-      _loading = true;  // Exibe o indicador de carregamento
-      _searched = true; // Marca que uma busca foi feita
+      _loading = true; 
+      _searched = true;
     });
 
     try {
-      final movies = await _service.searchMovies(query); // Chama a API com o termo digitado
+      final movies = await _service.searchMovies(query);
       setState(() => _results = movies); // Atualiza a lista com os resultados
     } catch (e) {
-      setState(() => _results = []); // Em caso de erro, esvazia a lista
+      setState(() => _results = []); // Erro
     } finally {
-      setState(() => _loading = false); // Sempre esconde o loading ao terminar
+      setState(() => _loading = false);
     }
   }
 
@@ -75,7 +73,7 @@ class _SearchScreenState extends State<SearchScreen> {
                 hintStyle: const TextStyle(color: Colors.white38), // Cor do texto de dica
                 filled: true,                                       // Habilita cor de preenchimento
                 fillColor: const Color(0xFF1F1B2E),                // Cor de fundo do campo
-                // Ícone de lupa à direita que dispara a busca ao tocar
+                // Ícone da lupa
                 suffixIcon: IconButton(
                   icon: const Icon(Icons.search, color: Colors.purpleAccent),
                   onPressed: _search, // Chama _search ao tocar na lupa
@@ -106,7 +104,7 @@ class _SearchScreenState extends State<SearchScreen> {
                             child: Text('Nenhum filme encontrado',
                                 style: GoogleFonts.poppins(color: Colors.white54)),
                           )
-                        // 4. Se há resultados: exibe a lista de cards
+                        // 4. Se há resultados: exibe cards
                         : ListView.builder(
                             itemCount: _results.length, // Total de filmes encontrados
                             itemBuilder: (context, index) {

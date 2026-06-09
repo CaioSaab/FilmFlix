@@ -7,7 +7,7 @@ import '../widgets/movie_card.dart';
 import '../widgets/app_drawer.dart';
 import 'detail_screen.dart';
 
-// TELA 1 — Apresentada por FELIPE BRAZ
+// TELA 1 — FELIPE BRAZ
 // Tela inicial: mostra um CarouselSlider em destaque (biblioteca do pub.dev)
 // e a lista de filmes populares vindos da API REST.
 // É uma tela COM ESTADO (Stateful).

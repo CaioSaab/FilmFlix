@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import '../models/movie.dart';
-import '../db/database_helper.dart';
+import '../db/database.dart';
 import '../widgets/movie_card.dart';
 import 'detail_screen.dart';
 
-// TELA 3 — Apresentada por EDUARDO ROBERTO
+// TELA 3 — EDUARDO ROBERTO
 // Tela de favoritos: lê os filmes salvos no BANCO DE DADOS LOCAL (sqflite).
 // Tela COM ESTADO (Stateful) — recarrega a lista ao voltar para ela.
 class FavoritesScreen extends StatefulWidget {
@@ -63,6 +63,8 @@ class _FavoritesScreenState extends State<FavoritesScreen> {
           ),
         ],
       ),
+
+
       // Lógica de exibição com operador ternário encadeado:
       body: _loading
           // 1. Se está carregando: mostra spinner centralizado

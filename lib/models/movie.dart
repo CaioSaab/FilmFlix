@@ -1,8 +1,8 @@
 // Modelo que representa um Filme.
 // Usado tanto pela API (TMDB) quanto pelo banco de dados local (favoritos).
 class Movie {
-  final int id;            // Identificador único do filme (vindo da API)
-  final String title;      // Título do filme
+  final int id;
+  final String title;      
   final String overview;   // Sinopse/descrição do filme
   final String posterPath; // Caminho parcial da imagem do pôster (ex: /abc.jpg)
   final double voteAverage; // Nota média dos usuários (0.0 a 10.0)

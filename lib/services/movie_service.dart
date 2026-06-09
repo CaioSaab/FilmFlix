@@ -6,7 +6,6 @@ import '../models/movie.dart';
 // Aqui ficam as chamadas HTTP que buscam os filmes.
 class MovieService {
   // Chave de API pública de demonstração do TMDB.
-  // Em produção, NÃO se deixa a chave no código — seria usada uma variável de ambiente.
   static const String _apiKey = '8265bd1679663a7ea12ac168da84d2e8';
   // URL base de todas as requisições ao TMDB
   static const String _baseUrl = 'https://api.themoviedb.org/3';
